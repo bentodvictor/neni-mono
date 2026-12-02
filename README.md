@@ -49,10 +49,11 @@ The repository provides pre-built font binaries organized under the [`fonts/`](.
    - Enclosing brackets `()`, `[]`, `{}` are vertically locked to `Y = 642.0` across `Regular`, `Bold`, `Italic`, and `Bold Italic` (fixing the 100-unit vertical jump between upright and bold/italic weights when syntax highlighters or rainbow-bracket plugins bold active brackets).
    - Left and right outer margins are mirrored around the horizontal cell center (`X = 616.5`) across all 4 styles (including `Italic` and `Bold Italic`) so opening and closing delimiters sit at identical distances from enclosed text.
 
-4. **Horizontal Optical Centering (`X = 616.5`) & Round Baseline Punctuation (`.`, `,`, `:`, `;`)**
+4. **Horizontal Optical Centering (`X = 616.5`) & Cohesive Round Dot Geometry**
    - Code symbols (`+`, `-`, `=`, `<`, `>`, `~`, `*`, `/`, `\`, `|`, `!`, `:`, `.`, `'`, `"`, `` ` ``, `$`, `@`, `#`, `·`) are horizontally centered inside the `1233`-unit monospace cell (following the `-11°` slant axis on Italic/Bold Italic for `.`, `,`, `:`, `;`).
    - `.`, `,`, `:` and `;` use clean round geometry anchored directly on baseline `Y = 0` (`0..376` Regular/Italic, `0..416` Bold/Bold Italic), with identical upper dots on `:` and `;` flush with x-height (`Y = 1120`) and identical smooth round comma tails (`Y = -320`) on `,` and `;`.
-   - `_` spans full-bleed (`0..1233`) seamlessly across all 4 weights, `|` locks to `Y = -483..1565` with zero weight jump, and `hmtx` left sidebearings match `glyf.xMin` with zero mismatches across all glyphs.
+   - Matching round dots are applied consistently across `!`, `?`, `¡`, `¿`, `i`, `j`, `…`, `·`, `÷`, `¨`, and `˙` across all 4 styles.
+   - `_` spans full-bleed (`0..1233`) seamlessly across all 4 weights, `|` locks to `Y = -483..1565` with zero weight jump, combining diacritics (`U+0300..U+036F`) are zero-width (`adv = 0`) for clean NFD rendering, `U+FFFD` is cleanly centered, and `hmtx` left sidebearings match `glyf.xMin` with zero mismatches across all glyphs.
 
 5. **Zero Ligatures (Strict 1:1 Character Grid)**
    - All OpenType ligature tables (`GSUB`, `GPOS`, `GDEF`) and precomposed ligature glyphs (`fi`, `fl`, `ff`, `ffi`, `ffl`, `U+FB00..U+FB06`) are completely stripped. Every character you type renders strictly in its own cell.
