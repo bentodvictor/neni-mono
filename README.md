@@ -53,6 +53,7 @@ The repository provides pre-built font binaries organized under the [`fonts/`](.
    - Code symbols (`+`, `-`, `=`, `<`, `>`, `~`, `*`, `/`, `\`, `|`, `!`, `:`, `.`, `'`, `"`, `` ` ``, `$`, `@`, `#`, `·`) are horizontally centered inside the `1233`-unit monospace cell (following the `-11°` slant axis on Italic/Bold Italic for `.`, `,`, `:`, `;`).
    - `.`, `,`, `:` and `;` use clean round geometry anchored directly on baseline `Y = 0` (`0..376` Regular/Italic, `0..416` Bold/Bold Italic), with identical upper dots on `:` and `;` flush with x-height (`Y = 1120`) and identical smooth round comma tails (`Y = -320`) on `,` and `;`.
    - Matching round dots are applied consistently across `!`, `?`, `¡`, `¿`, `i`, `j`, `…`, `·`, `÷`, `¨`, and `˙` across all 4 styles.
+   - Signature **Reverse-Slashed Zero (`0`)**: features a seamless full reverse diagonal slash (`\`) across all 4 styles — keeping `0` unmistakably distinct from `O`, `Ø`, and `∅` with high legibility even in Italic and Bold.
    - `_` spans full-bleed (`0..1233`) seamlessly across all 4 weights, `|` locks to `Y = -483..1565` with zero weight jump, combining diacritics (`U+0300..U+036F`) are zero-width (`adv = 0`) for clean NFD rendering, `U+FFFD` is cleanly centered, and `hmtx` left sidebearings match `glyf.xMin` with zero mismatches across all glyphs.
 
 5. **Zero Ligatures (Strict 1:1 Character Grid)**
